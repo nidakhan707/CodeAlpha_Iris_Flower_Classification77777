@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained model binary: tied to the scikit-learn version, so it is rebuilt locally
+# (python -m src.train, or automatically on first launch of the app).
+# models/metrics.json IS committed so the results are visible on GitHub.
+models/*.joblib
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local Streamlit secrets (none are used by this project)
+.streamlit/secrets.toml

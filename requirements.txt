@@ -1,0 +1,9 @@
+# Runtime dependencies for the model, the notebook helpers and the Streamlit app.
+# Lower bounds = oldest versions this project was tested against (see README, "Compatibility").
+# Upper bounds = next major version, to avoid unexpected breaking changes.
+numpy>=2.1,<3
+pandas>=2.2,<4
+scikit-learn>=1.6,<2
+matplotlib>=3.9,<4
+seaborn>=0.13,<0.14
+streamlit>=1.45,<2
